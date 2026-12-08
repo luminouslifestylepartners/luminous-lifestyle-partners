@@ -1,61 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="google-site-verification" content="5VSjnCHfrzPhC36E4KrsWNza5wFx4Os3iqYzoKVwX4Q" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luminous Lifestyle Partners — Personal Concierge & Functional Food, Basel</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Luminous Lifestyle Partners | Personal Concierge Services in Basel</title>
+  <meta name="description" content="Professional personal concierge and lifestyle assistance in Basel, Switzerland. Practical, personalized support for individuals, families, professionals and international residents.">
+  <meta name="google-site-verification" content="5VSjnCHfrzPhC36E4KrsWNza5wFx4Os3iqYzoKVwX4Q">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://luminous-lifestyle-partners.luminouslifestylepartners.workers.dev/">
+
+  <meta property="og:title" content="Luminous Lifestyle Partners | Personal Concierge Services in Basel">
+  <meta property="og:description" content="More time for living. Less time managing the everyday. Personalized concierge assistance in Basel and surrounding areas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://luminous-lifestyle-partners.luminouslifestylepartners.workers.dev/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Luminous Lifestyle Partners",
+    "url": "https://luminous-lifestyle-partners.luminouslifestylepartners.workers.dev/",
+    "email": "Luminouslifestylepartners@proton.me",
+    "description": "Personal concierge and non-medical lifestyle assistance for individuals, families, professionals and international residents in Basel and surrounding areas.",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Basel and surrounding areas, Switzerland"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Basel",
+      "addressCountry": "CH"
+    },
+    "priceRange": "CHF 45 per hour"
+  }
+  </script>
+
   <style>
-    body <!-- Structured business data --> <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Luminous Lifestyle Partners","description":"Non-medical personal assistance services in Basel, Switzerland.","url":"https://luminous-lifestyle-partners.luminouslifestylepartners.workers.dev/","address":{"@type":"PostalAddress","addressLocality":"Basel","addressCountry":"CH"},"areaServed":{"@type":"City","name":"Basel"}}</script>
- {
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.65;
-      max-width: 720px;
+    :root {
+      --cream: #f8f5ef;
+      --paper: #fffdf9;
+      --charcoal: #29272a;
+      --muted: #686269;
+      --plum: #76516f;
+      --line: #e7dfdf;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--charcoal);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    header {
+      padding: 26px 22px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .brand {
+      color: var(--plum);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    nav { margin-top: 14px; }
+    nav a {
+      display: inline-block;
+      margin: 4px 10px;
+      color: var(--charcoal);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    nav a:hover { color: var(--plum); }
+    main {
+      max-width: 960px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem;
-      color: #1f2933;
-      background: #faf9f6;
+      padding: 0 24px;
     }
-    h1 { font-size: 1.9rem; margin-bottom: 0.35rem; }
-    .subtitle { color: #4b5563; font-size: 1.05rem; margin-bottom: 1.75rem; }
-    h2 { font-size: 1.2rem; margin-top: 2rem; margin-bottom: 0.5rem; }
-    ul { padding-left: 1.25rem; }
-    li { margin-bottom: 0.5rem; }
+    section {
+      padding: 65px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero {
+      padding-top: 90px;
+      padding-bottom: 85px;
+      text-align: center;
+    }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 {
+      max-width: 780px;
+      margin: 0 auto 20px;
+      font-size: clamp(2.2rem, 6vw, 3.6rem);
+      font-weight: 600;
+    }
+    h2 {
+      color: var(--plum);
+      font-size: 1.9rem;
+      margin-top: 0;
+    }
+    h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    p { margin: 0 0 16px; }
+    .intro {
+      max-width: 700px;
+      margin: 0 auto 25px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+    .location { color: var(--plum); font-weight: 600; }
+    .button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 24px;
+      border-radius: 4px;
+      background: var(--plum);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .button:hover { opacity: 0.9; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .service {
+      padding: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+    .service p { color: var(--muted); margin-bottom: 0; }
+    .price { color: var(--plum); font-size: 1.5rem; font-weight: 700; }
     .notice {
-      margin-top: 2rem;
-      padding: 1rem 1.25rem;
-      background: #f1efe9;
-      border-left: 3px solid #4b5563;
-      font-size: 0.95rem;
+      padding: 20px;
+      background: var(--paper);
+      border-left: 3px solid var(--plum);
     }
-    a { color: #1d4ed8; }
+    .language-section { padding-top: 55px; }
+    footer {
+      padding: 35px 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--plum); }
+    @media (max-width: 600px) {
+      main { padding: 0 19px; }
+      section { padding: 48px 0; }
+      .hero { padding-top: 65px; }
+      nav a { margin: 4px 7px; }
+    }
   </style>
 </head>
+
 <body>
-  <h1>Luminous Lifestyle Partners</h1>
-  <p class="subtitle">Discreet, non-medical support for everyday life — from errands and organisation to bespoke recipe design. Functional food, crafted specifically for sensitive digestion and optimal health.</p>
+<header>
+  <div class="brand">LUMINOUS LIFESTYLE PARTNERS</div>
+  <nav aria-label="Main navigation">
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#development">Food Innovation</a>
+    <a href="#contact">Contact</a>
+    <a href="#deutsch">Deutsch</a>
+  </nav>
+</header>
 
-  <p>
-    We support individuals and families with practical day-to-day execution — helping you stay organized, independent, and supported with reliability and care. Our specialty: recipe design built around your digestion and wellbeing, so the food you eat works with your body, not against it.
-  </p>
+<main>
+  <section class="hero">
+    <h1>More time for living. Less time managing the everyday.</h1>
+    <p class="intro">
+      Personalized, practical assistance for individuals, families,
+      professionals and international residents in Basel and surrounding areas.
+    </p>
+    <p class="location">Basel, Switzerland</p>
+    <a class="button" href="#contact">Get in Touch</a>
+  </section>
 
-  <h2>Everyday support, tailored to you — with a speciality in functional food</h2>
-  <ul>
-    <li><strong>Errands &amp; daily logistics:</strong> Practical non-medical help with errands, shopping, appointments, and everyday coordination.</li>
-    <li><strong>Household &amp; administrative organization:</strong> Support organizing household routines, paperwork, schedules, and personal administration.</li>
-    <li><strong>Life-transition &amp; relocation support:</strong> Hands-on non-medical assistance settling in, coordinating setups, and navigating life transitions.</li>
-    <li><strong>Bespoke recipe design:</strong> Practical grocery planning, recipe sharing, and daily meal routines.</li>
-    <li><strong>Non-medical lifestyle support:</strong> Discreet day-to-day personal support aligned with personal autonomy and daily routines.</li>
-  </ul>
+  <section id="services">
+    <h2>Personal Concierge &amp; Lifestyle Assistance</h2>
+    <p>
+      Everyday responsibilities can take time and energy away from the things
+      that matter most. Luminous Lifestyle Partners provides flexible,
+      individualized assistance designed around your needs and priorities.
+    </p>
+    <div class="grid">
+      <div class="service">
+        <h3>Everyday Concierge</h3>
+        <p>Shopping, errands, appointment coordination and practical day-to-day assistance.</p>
+      </div>
+      <div class="service">
+        <h3>Household &amp; Administrative Support</h3>
+        <p>Household organization, scheduling, paperwork and coordination of everyday responsibilities.</p>
+      </div>
+      <div class="service">
+        <h3>Relocation Assistance</h3>
+        <p>Practical support for settling into Basel, local orientation and navigating a new environment.</p>
+      </div>
+      <div class="service">
+        <h3>Personalized Lifestyle Assistance</h3>
+        <p>Flexible support tailored to individual circumstances, preferences and changing priorities.</p>
+      </div>
+    </div>
+  </section>
 
-  <div class="notice">
-    <strong>Non-Medical Care Notice:</strong> Our services are strictly non-medical and do not
-    replace licensed medical, nursing, or clinical care. Client privacy and discretion are central to our work.
-  </div>
+  <section id="experience">
+    <h2>Experience You Can Rely On</h2>
+    <p>
+      With more than 20 years of professional personal assistance experience,
+      Luminous Lifestyle Partners brings a practical, attentive and individualized
+      approach to everyday support.
+    </p>
+    <p>Each arrangement is shaped around the person, the assignment and the level of assistance required.</p>
+  </section>
 
-  <h2>Contact</h2>
-  <p>
-    To discuss tailored support or availability in Basel, email
-    <a href="mailto:LuminousLifestylePartners@Proton.me">LuminousLifestylePartners@Proton.me</a>.
-  </p>
+  <section id="pricing">
+    <h2>Services &amp; Pricing</h2>
+    <p class="price">CHF 45 per hour</p>
+    <p>A minimum booking of two hours applies to each assignment. The minimum assignment fee is CHF 90.</p>
+    <p>Recurring arrangements may be discussed and negotiated.</p>
+    <p>
+      Travel required for an assignment is paid by the client. Additional assignment-related expenses,
+      including purchases, parking, admission fees and delivery charges, must be funded by the client in advance.
+    </p>
+    <p>
+      Anticipated expenses are discussed and approved before the assignment.
+      Luminous Lifestyle Partners does not finance client purchases or assignment expenses.
+    </p>
+    <div class="notice">
+      <strong>Service scope:</strong>
+      Luminous Lifestyle Partners provides non-medical assistance.
+      Services do not replace licensed medical, nursing or clinical care.
+    </div>
+  </section>
+
+  <section id="development">
+    <h2>Food Innovation &amp; Development</h2>
+    <p>
+      Alongside its concierge services, Luminous Lifestyle Partners is developing
+      initiatives focused on food accessibility, fermentation and functional food characteristics.
+    </p>
+    <h3>Food Without Barriers</h3>
+    <p>
+      An initiative exploring inclusive food options and practical alternatives
+      for people with different dietary and digestive needs.
+    </p>
+    <h3>Fermentation Research &amp; Development</h3>
+    <p>
+      Ongoing exploration of lacto-fermentation, food composition, nitrate availability
+      and other fermentation-related characteristics.
+    </p>
+    <p>These projects are part of LLP's wider development and are distinct from its personal concierge services.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p>
+      If you are looking for practical, personalized assistance in Basel or the surrounding area,
+      get in touch to discuss your requirements.
+    </p>
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:Luminouslifestylepartners@proton.me">Luminouslifestylepartners@proton.me</a>
+    </p>
+    <p><strong>Location:</strong> Basel, Switzerland</p>
+  </section>
+
+  <section id="deutsch" class="language-section" lang="de">
+    <h2>Persönliche Concierge- &amp; Alltagsassistenz</h2>
+    <p>Mehr Zeit für das Leben. Weniger Zeit für die Organisation des Alltags.</p>
+    <p>
+      Luminous Lifestyle Partners bietet persönliche und flexible Unterstützung für Einzelpersonen,
+      Familien, Berufstätige und internationale Einwohnerinnen und Einwohner in Basel und Umgebung.
+    </p>
+
+    <h3>Unsere Dienstleistungen</h3>
+    <div class="grid">
+      <div class="service">
+        <h3>Alltagsassistenz</h3>
+        <p>Einkäufe, Besorgungen, Terminorganisation und praktische Unterstützung im Alltag.</p>
+      </div>
+      <div class="service">
+        <h3>Haushalt &amp; Administration</h3>
+        <p>Organisation des Haushalts, Terminplanung, Unterlagen und Koordination alltäglicher Aufgaben.</p>
+      </div>
+      <div class="service">
+        <h3>Unterstützung beim Umzug</h3>
+        <p>Praktische Hilfe beim Ankommen in Basel und Orientierung in einer neuen Umgebung.</p>
+      </div>
+      <div class="service">
+        <h3>Individuelle Lebensassistenz</h3>
+        <p>Flexible Unterstützung, abgestimmt auf persönliche Bedürfnisse und Prioritäten.</p>
+      </div>
+    </div>
+
+    <h3>Erfahrung</h3>
+    <p>
+      Mehr als 20 Jahre Berufserfahrung in der persönlichen Assistenz.
+      Wir bieten eine aufmerksame, praktische und individuelle Unterstützung.
+    </p>
+
+    <h3>Preise</h3>
+    <p>CHF 45 pro Stunde. Mindestbuchung: zwei Stunden (CHF 90 Mindestbetrag pro Auftrag).</p>
+    <p>
+      Regelmässige Vereinbarungen können individuell besprochen werden.
+      Die für einen Auftrag erforderlichen Reisekosten trägt die Kundschaft.
+      Zusätzliche auftragsbezogene Ausgaben müssen im Voraus finanziert werden.
+      Erwartete Kosten werden vorab besprochen und genehmigt.
+    </p>
+    <p class="notice">
+      Die Dienstleistungen sind nicht-medizinischer Natur und ersetzen keine medizinische,
+      pflegerische oder klinische Versorgung.
+    </p>
+
+    <h3>Lebensmittelinnovation &amp; Entwicklung</h3>
+    <p>
+      Food Without Barriers beschäftigt sich mit inklusiven Lebensmitteloptionen.
+      Weitere Entwicklungsarbeiten befassen sich mit Fermentation,
+      Lebensmittelzusammensetzung und funktionellen Eigenschaften.
+    </p>
+
+    <h3>Kontakt</h3>
+    <p>
+      Für Anfragen:
+      <a href="mailto:Luminouslifestylepartners@proton.me">Luminouslifestylepartners@proton.me</a>
+    </p>
+    <p>Basel, Schweiz</p>
+  </section>
+</main>
+
+<footer>
+  <p>Luminous Lifestyle Partners</p>
+  <p>Basel, Switzerland</p>
+  <p>© 2026 Luminous Lifestyle Partners</p>
+</footer>
 </body>
 </html>
+
